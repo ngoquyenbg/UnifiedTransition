@@ -80,6 +80,8 @@ python evaluate.py --a unified_comp_pre7_s{seed} unified_comp_pre42_s{seed} unif
 
 ## Expected results (test set, mean over seeds)
 
+## Expected results (test set, mean over seeds)
+
 | System | Seg. | UAS | LAS | NER P | NER R | NER F1 |
 |---|---|---|---|---|---|---|
 | Span without trees | | | | 80.07 | 86.00 | 82.93 |
@@ -89,6 +91,8 @@ python evaluate.py --a unified_comp_pre7_s{seed} unified_comp_pre42_s{seed} unif
 | + pre-training on trees | 99.10 | 93.65 | 89.80 | 82.26 | 83.74 | 83.00 |
 | + pre-training on trees and entities | 99.14 | 93.70 | 89.88 | 82.65 | 83.82 | 83.23 |
 | *10% of the training set* | | | | | | |
+| Span without trees | | | | 74.01 | 80.89 | 77.30 |
+| Biaffine parser → Span (pipeline) | 97.33 | 88.78 | 84.41 | 74.68 | 80.48 | 77.46 |
 | Unified + composed embedding | 97.19 | 87.11 | 82.51 | 75.99 | 75.49 | 75.74 |
 | + pre-training on trees | 98.30 | 91.78 | 87.83 | 76.82 | 76.99 | 76.90 |
 | + pre-training on trees and entities | 98.28 | 91.84 | 87.93 | 78.00 | 78.43 | 78.21 |
